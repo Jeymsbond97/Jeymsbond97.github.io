@@ -37,7 +37,7 @@ const posts = (await getPosts(lang))
   .filter((p): p is typeof p & { cover: string } => Boolean(p.cover))
   .slice(0, 3);
 
-const title = lang === 'ko' ? 'Tokhirbek Aminjonov · 로봇 소프트웨어 엔지니어' : 'Tokhirbek Aminjonov · Robot Software Engineer';
+const title = lang === 'ko' ? 'Tokhirbek Aminjonov · 로봇 & Physical AI 엔지니어' : 'Tokhirbek Aminjonov · Robotics & Physical AI Engineer';
 const description = t(lang, 'hero.value');
 ---
 <BaseLayout lang={lang} title={title} description={description} type="profile">

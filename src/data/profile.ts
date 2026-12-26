@@ -10,7 +10,6 @@ export const profile = {
   location: { en: 'Seoul, South Korea', ko: '대한민국 서울' } as L,
   links: {
     linkedin: 'https://www.linkedin.com/in/aminjonov-tokhirbek/',
-    github: 'https://github.com/Jeymsbond97',
     youtube: 'https://www.youtube.com/@jeyms_bond97',
   },
   /** FormSubmit AJAX endpoint: messages arrive in the inbox above. */
@@ -41,7 +40,7 @@ export interface Job {
 
 export const experience: Job[] = [
   {
-    title: { en: 'Robotics Software Engineer', ko: '로보틱스 소프트웨어 엔지니어' },
+    title: { en: 'Robotics Engineer (Physical AI)', ko: '로봇 엔지니어 (Physical AI)' },
     company: { en: 'Cutshion', ko: '쿳션(Cutshion)' },
     about: {
       en: 'Robot application company: AI vision, collaborative robots and AMRs for smart factories and service',
@@ -80,7 +79,7 @@ export const experience: Job[] = [
     ],
   },
   {
-    title: { en: 'Software Engineer', ko: '소프트웨어 엔지니어' },
+    title: { en: 'Software Developer (Full-Stack & Mobile)', ko: '소프트웨어 개발자 (풀스택 & 모바일)' },
     company: { en: 'KEICO', ko: 'KEICO(케이코플러스)' },
     about: {
       en: 'IoT-based energy management (EMS) and demand response platform company',
@@ -149,15 +148,15 @@ export const experience: Job[] = [
 export const education = [
   {
     school: { en: 'Jeonbuk National University', ko: '전북대학교' },
-    degree: { en: 'B.E. Computer Science and Engineering · GPA 3.9', ko: '컴퓨터공학부 컴퓨터공학전공 학사 · 학점 3.9' },
-    period: { en: 'Sep 2021 – Feb 2025', ko: '2021.09 – 2025.02' },
+    degree: { en: 'B.E. Computer Science and Engineering · GPA 3.7', ko: '컴퓨터공학부 컴퓨터공학전공 학사 · 학점 3.7' },
+    period: { en: '2019 – 2025', ko: '2019 – 2025' },
     place: { en: 'Jeonju, South Korea', ko: '대한민국 전주' } as L,
-    years: '2021–2025',
+    years: '2019–2025',
     note: { en: 'Excellent Student Award 2023 (top 10 of the department)', ko: '2023 우수학생상 (학과 성적 상위 10명)' } as L | undefined,
   },
   {
     school: { en: 'Ferghana Polytechnic Institute', ko: '페르가나 공과대학교 (우즈베키스탄)' },
-    degree: { en: 'B.E. Mechanical Engineering', ko: '기계공학 학사' },
+    degree: { en: 'B.E. Mechanical Engineering · GPA 3.9', ko: '기계공학 학사 · 학점 3.9' },
     period: { en: '2016 – 2019', ko: '2016 – 2019' },
     place: { en: 'Ferghana, Uzbekistan', ko: '우즈베키스탄 페르가나' } as L,
     years: '2016–2019',
@@ -181,8 +180,8 @@ export const achievements: Achievement[] = [
     year: '2025',
     title: { en: "Bachelor's diploma", ko: '학사 학위' },
     detail: {
-      en: 'B.E. Computer Science and Engineering, Jeonbuk National University. Graduated in Feb 2025 with a GPA of 3.9.',
-      ko: '전북대학교 컴퓨터공학 학사. 2025년 2월 학점 3.9로 졸업.',
+      en: 'B.E. Computer Science and Engineering, Jeonbuk National University. Graduated in Feb 2025 with a GPA of 3.7.',
+      ko: '전북대학교 컴퓨터공학 학사. 2025년 2월 학점 3.7로 졸업.',
     },
   },
   {

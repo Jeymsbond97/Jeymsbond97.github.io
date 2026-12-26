@@ -7,7 +7,7 @@ export async function GET(context: APIContext) {
   const posts = await getPosts('en');
   return rss({
     title: 'Tokhirbek Aminjonov · Blog',
-    description: 'Robotics exhibitions, engineering notes and life in Korea from a robot software engineer in Seoul.',
+    description: 'Robotics exhibitions, engineering notes and life in Korea from a robotics and Physical AI engineer in Seoul.',
     site,
     items: posts.map(({ entry, slug, translated }) => {
       const { images, video } = postMedia(slug, entry.data);

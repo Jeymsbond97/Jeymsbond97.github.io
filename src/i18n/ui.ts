@@ -16,7 +16,7 @@ export const ui = {
     'lang.switch': '한국어로 보기',
 
     'hero.status': 'Seoul · E-7 visa',
-    'hero.role': 'Robot Software Engineer · Physical AI Engineer',
+    'hero.role': 'Robotics & Physical AI Engineer',
     'hero.value':
       'I build software for humanoids, collaborative robot arms and service robots. Perception, on-device AI, motion control and PLC integration are my daily work. Before robotics I spent four years as a full-stack developer. That is why I also deliver the whole system around the robot, from the backend to the operator app.',
     'hero.cta.projects': 'View projects',
@@ -31,7 +31,7 @@ export const ui = {
     'about.title': 'About',
     'about.heading': 'Software that puts robots to work on real sites',
     'about.body1':
-      'I am a robot software engineer and Physical AI engineer at Cutshion in Seoul. I take a robot from the crate to a job it does every day. I connect its cameras, arm, gripper and PLC, write the vision and on-device AI, teach the motions on site and build the apps people use to run it.',
+      'I am a robotics and Physical AI engineer at Cutshion in Seoul. I take a robot from the crate to a job it does every day. I connect its cameras, arm, gripper and PLC, write the vision and on-device AI, teach the motions on site and build the apps people use to run it.',
     'about.body2':
       'I work with JAKA collaborative arms, the JAKA Lumi service robot and humanoids in simulation. Before robotics I spent four years on mobile apps, web platforms, IoT and backend services, so I build the whole system around the robot.',
     'about.body3':
@@ -142,7 +142,7 @@ export const ui = {
     'contact.band.email': 'Email me',
     'contact.band.form': 'Contact form',
     'resume.label': 'Resume download',
-    'resume.summaryLine': 'Robot software engineer at Cutshion in Seoul. I build the software for collaborative and service robots: computer vision, on-device AI, robot motion and PLC integration.',
+    'resume.summaryLine': 'Robotics and Physical AI engineer at Cutshion in Seoul. I build the software for collaborative and service robots: computer vision, on-device AI, robot motion and PLC integration.',
     'resume.open': 'Open in new tab',
     'resume.preview': 'Preview',
     'notfound.label': 'Signal lost',
@@ -274,7 +274,7 @@ export const ui = {
     'lang.switch': 'View in English',
 
     'hero.status': '서울 · E-7 비자',
-    'hero.role': '로봇 소프트웨어 엔지니어 · Physical AI 엔지니어',
+    'hero.role': '로봇 & Physical AI 엔지니어',
     'hero.value':
       '휴머노이드, 협동로봇 암, 서비스 로봇을 위한 소프트웨어를 개발합니다. 인식, 온디바이스 AI, 모션 제어, PLC 연동이 제 주력 분야입니다. 로봇 분야 이전 4년간 풀스택 개발자로 일한 경험을 바탕으로 백엔드부터 운영 앱까지 로봇을 둘러싼 전체 시스템을 완성합니다.',
     'hero.cta.projects': '프로젝트 보기',
@@ -289,7 +289,7 @@ export const ui = {
     'about.title': '소개',
     'about.heading': '로봇이 실제 현장에서 일하게 만드는 소프트웨어',
     'about.body1':
-      '서울 쿳션(Cutshion)의 로봇 소프트웨어 엔지니어이자 Physical AI 엔지니어입니다. 로봇을 처음 받은 날부터 현장에서 매일 일하는 날까지 책임집니다. 카메라, 로봇팔, 그리퍼, PLC를 연동하고 비전과 온디바이스 AI를 개발합니다. 현장에서 동작을 티칭하고 운영자가 쓰는 앱까지 만듭니다.',
+      '서울 쿳션(Cutshion)의 로봇 및 Physical AI 엔지니어입니다. 로봇을 처음 받은 날부터 현장에서 매일 일하는 날까지 책임집니다. 카메라, 로봇팔, 그리퍼, PLC를 연동하고 비전과 온디바이스 AI를 개발합니다. 현장에서 동작을 티칭하고 운영자가 쓰는 앱까지 만듭니다.',
     'about.body2':
       'JAKA 협동로봇 암, JAKA Lumi 서비스 로봇, 시뮬레이션 속 휴머노이드를 다룹니다. 로봇 분야로 오기 전에는 4년간 모바일 앱, 웹 플랫폼, IoT, 백엔드 서비스를 개발했기 때문에 로봇을 둘러싼 전체 시스템을 직접 만들 수 있습니다.',
     'about.body3':
@@ -400,7 +400,7 @@ export const ui = {
     'contact.band.email': '이메일 보내기',
     'contact.band.form': '문의 양식',
     'resume.label': '이력서 다운로드',
-    'resume.summaryLine': '서울 쿳션(Cutshion)의 로봇 소프트웨어 엔지니어입니다. 협동로봇과 서비스 로봇의 컴퓨터 비전, 온디바이스 AI, 로봇 모션, PLC 연동 소프트웨어를 개발합니다.',
+    'resume.summaryLine': '서울 쿳션(Cutshion)의 로봇 및 Physical AI 엔지니어입니다. 협동로봇과 서비스 로봇의 컴퓨터 비전, 온디바이스 AI, 로봇 모션, PLC 연동 소프트웨어를 개발합니다.',
     'resume.open': '새 탭에서 열기',
     'resume.preview': '미리보기',
     'notfound.label': '신호 끊김',

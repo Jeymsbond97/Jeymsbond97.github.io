@@ -36,14 +36,14 @@ const jsonLd = {
   '@type': 'Person',
   name: profile.name,
   alternateName: profile.nickname,
-  jobTitle: 'Robot Software Engineer',
+  jobTitle: 'Robotics & Physical AI Engineer',
   url: new URL('/', site).href,
   image: new URL('/headshot.jpg', site).href,
   email: `mailto:${profile.email}`,
   worksFor: { '@type': 'Organization', name: 'Cutshion' },
   address: { '@type': 'PostalAddress', addressLocality: 'Seoul', addressCountry: 'KR' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Jeonbuk National University' },
-  sameAs: [profile.links.linkedin, profile.links.github, profile.links.youtube],
+  sameAs: [profile.links.linkedin, profile.links.youtube],
   knowsAbout: ['ROS 2', 'Collaborative robots', 'JAKA', 'Computer vision', 'YOLO', 'TensorRT', 'NVIDIA Jetson', 'PLC', 'Modbus', 'Factory automation', 'Service robots', 'Reinforcement learning', 'MuJoCo', 'Isaac Lab'],
 };
 ---

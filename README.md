@@ -1,6 +1,6 @@
 # Tokhirbek Aminjonov · Portfolio
 
-Personal portfolio and blog of **Tokhirbek Aminjonov**, robot software engineer in Seoul.
+Personal portfolio and blog of **Tokhirbek Aminjonov**, robotics and Physical AI engineer in Seoul.
 Live at **https://jeymsbond97.github.io/** (English) and **https://jeymsbond97.github.io/ko/** (Korean).
 
 ## What is inside
