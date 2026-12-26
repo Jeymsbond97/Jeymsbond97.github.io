@@ -10,7 +10,10 @@ import { stats } from '../data/profile';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const resumePdf = `${base}/resume/Tokhirbek_Aminjonov_Resume_${lang === 'ko' ? 'KO' : 'EN'}.pdf`;
+const resumes = [
+  { code: 'EN', name: 'English', hreflang: 'en' },
+  { code: 'KO', name: '한국어', hreflang: 'ko' },
+].map((r) => ({ ...r, href: `${base}/resume/Tokhirbek_Aminjonov_Resume_${r.code}.pdf` }));
 // The two titles stay whole on narrow screens; the line may only break after the separator dot.
 const roles = t(lang, 'hero.role').split(' · ');
 ---
@@ -66,9 +69,18 @@ const roles = t(lang, 'hero.role').split(' · ');
           <a class="btn btn-primary" href={localize(lang, '/projects/')} data-magnetic>
             {t(lang, 'hero.cta.projects')} <Icon name="arrow-right" class="arrow" />
           </a>
-          <a class="btn" href={resumePdf} download data-magnetic>
-            <Icon name="download" /> {t(lang, 'hero.cta.resume')}
-          </a>
+          <details class="dl" data-resume-menu>
+            <summary class="btn"><Icon name="download" /> {t(lang, 'hero.cta.resume')} <span class="dl__caret" aria-hidden="true"></span></summary>
+            <ul class="dl__menu">
+              {resumes.map((r) => (
+                <li>
+                  <a href={r.href} download hreflang={r.hreflang} data-astro-prefetch="false">
+                    <span class="dl__code" aria-hidden="true">{r.code}</span><span lang={r.hreflang}>{r.name}</span><span class="dl__type">PDF</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
           <a class="btn btn-ghost" href={localize(lang, '/contact/')} data-magnetic>
             <Icon name="mail" /> {t(lang, 'hero.cta.contact')}
           </a>
@@ -94,6 +106,21 @@ const roles = t(lang, 'hero.role').split(' · ');
 
 <script>
   import '../scripts/lumi3d.ts';
+
+  /* Resume menu: a native <details>, so it opens without JavaScript. This only closes it after a choice, an outside click or Escape. */
+  const menu = () => document.querySelector<HTMLDetailsElement>('[data-resume-menu][open]');
+  document.addEventListener('click', (e) => {
+    const open = menu();
+    if (!open) return;
+    const target = e.target as Element;
+    if (!open.contains(target) || target.closest('.dl__menu a')) open.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    const open = menu();
+    if (e.key !== 'Escape' || !open) return;
+    open.open = false;
+    open.querySelector('summary')?.focus();
+  });
 </script>
 
 <style>
@@ -198,6 +225,20 @@ const roles = t(lang, 'hero.role').split(' · ');
   .fact :global(svg) { color: var(--accent); flex: none; }
   .ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(22px, 3.2vh, 32px); }
 
+  /* resume button with a language menu */
+  .dl { position: relative; }
+  .dl > summary { width: 100%; list-style: none; cursor: pointer; }
+  .dl > summary::-webkit-details-marker { display: none; }
+  .dl__caret { width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.8px 1.8px 0; transform: translateY(-2px) rotate(45deg); transition: transform 0.2s var(--ease); }
+  .dl[open] .dl__caret { transform: translateY(2px) rotate(225deg); }
+  .dl__menu { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--surface-solid); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); }
+  .dl__menu a { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 3px; color: var(--text); text-decoration: none; white-space: nowrap; }
+  .dl__menu a:is(:hover, :focus-visible) { background: rgba(64, 230, 255, 0.12); }
+  .dl__code { font-family: var(--f-mono); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; color: var(--accent); }
+  .dl__type { margin-left: auto; font-family: var(--f-mono); font-size: 0.6875rem; letter-spacing: 0.1em; color: var(--muted); }
+  /* an open menu may reach over the stats row below */
+  .hero__inner:has(.dl[open]) { z-index: 4; }
+
   /* ---------------------------------------------------------------- stats: HUD frames with dot-matrix numerals */
   .stats { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0; padding: 0 0 clamp(28px, 4vw, 48px); }
   .stat {
@@ -213,6 +254,9 @@ const roles = t(lang, 'hero.role').split(' · ');
   .stat__idx { position: absolute; top: 10px; right: 12px; font-family: var(--f-mono); font-size: 0.625rem; letter-spacing: 0.12em; color: var(--faint); }
   .stat__pre { font-family: var(--f-mono); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.12em; color: var(--accent); margin-right: 8px; align-self: center; }
   .stat__cap { font-size: 0.875rem; line-height: 1.4; color: var(--muted); }
+
+  /* wide screens: the three buttons stay on one row */
+  @media (min-width: 1181px) { .ctas { flex-wrap: nowrap; width: max-content; } }
 
   /* ---------------------------------------------------------------- medium screens: narrower copy, robot further right */
   @media (max-width: 1180px) {
@@ -244,7 +288,7 @@ const roles = t(lang, 'hero.role').split(' · ');
   }
   @media (max-width: 520px) {
     .stage { --lumi-focus-x: 0.6; }
-    .ctas .btn { flex: 1 1 auto; }
+    .ctas > .btn, .dl { flex: 1 1 auto; }
     .stat { padding: 14px; }
   }
 </style>

@@ -173,7 +173,7 @@ Replace the two PDFs in `public/resume/` and keep their names:
 - `public/resume/Tokhirbek_Aminjonov_Resume_EN.pdf`
 - `public/resume/Tokhirbek_Aminjonov_Resume_KO.pdf`
 
-The resume page, the hero download button and the file sizes shown on the page all read these files,
+The resume page, the hero download menu and the file sizes shown on the page all read these files,
 so nothing else needs to change.
 
 ## Add a project
