@@ -41,8 +41,8 @@ const overHero = path === localize(lang, '/');
 
     <nav class="nav" aria-label="Primary">
       <ul>
-        {nav.map((n, i) => (
-          <li><a href={n.href} class:list={{ active: isActive(n.href) }} aria-current={isActive(n.href) ? 'page' : undefined}><span class="nav__i" aria-hidden="true">0{i + 1}</span>{n.label}</a></li>
+        {nav.map((n) => (
+          <li><a href={n.href} class:list={{ active: isActive(n.href) }} aria-current={isActive(n.href) ? 'page' : undefined}>{n.label}</a></li>
         ))}
       </ul>
     </nav>
@@ -66,9 +66,9 @@ const overHero = path === localize(lang, '/');
   <div class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
     <nav class="container" aria-label="Mobile">
       <ul>
-        <li style="--i:0"><a href={localize(lang, '/')}><span class="m-i" aria-hidden="true">00</span>{t(lang, 'nav.home')}</a></li>
-        {nav.map((n, i) => <li style={`--i:${i + 1}`}><a href={n.href} aria-current={isActive(n.href) ? 'page' : undefined}><span class="m-i" aria-hidden="true">0{i + 1}</span>{n.label}</a></li>)}
-        <li style={`--i:${nav.length + 1}`}><a href={contactHref} aria-current={isActive(contactHref) ? 'page' : undefined}><span class="m-i" aria-hidden="true">0{nav.length + 1}</span>{t(lang, 'nav.contact')}</a></li>
+        <li style="--i:0"><a href={localize(lang, '/')}>{t(lang, 'nav.home')}</a></li>
+        {nav.map((n, i) => <li style={`--i:${i + 1}`}><a href={n.href} aria-current={isActive(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+        <li style={`--i:${nav.length + 1}`}><a href={contactHref} aria-current={isActive(contactHref) ? 'page' : undefined}>{t(lang, 'nav.contact')}</a></li>
       </ul>
     </nav>
   </div>
@@ -209,9 +209,7 @@ const overHero = path === localize(lang, '/');
     text-decoration: none; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: var(--track-mono); text-transform: uppercase;
     color: var(--muted); border-radius: var(--r-btn); transition: color 0.15s;
   }
-  .nav__i { font-family: var(--font-dot); font-weight: 900; font-size: 0.8125rem; color: var(--faint); letter-spacing: 0.04em; transition: color 0.15s; }
   .nav a:hover, .nav a.active { color: var(--text); }
-  .nav a:hover .nav__i, .nav a.active .nav__i { color: var(--accent); }
   .nav a::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 8px; height: 1px; background: var(--accent); box-shadow: 0 0 6px var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease); }
   .nav a:hover::after, .nav a.active::after { transform: scaleX(1); }
 
@@ -248,7 +246,6 @@ const overHero = path === localize(lang, '/');
   .mobile-nav li { border-bottom: 1px solid var(--line); animation: menu-in 0.5s var(--ease) both; animation-delay: calc(var(--i) * 50ms); }
   .mobile-nav a { display: flex; align-items: baseline; gap: 14px; min-height: 64px; padding-block: 14px; font-family: var(--font-display); font-weight: 600; font-size: clamp(1.375rem, 6vw, 1.75rem); text-decoration: none; letter-spacing: -0.01em; }
   .mobile-nav a[aria-current='page'] { color: var(--accent); }
-  .m-i { font-family: var(--font-dot); font-weight: 900; font-size: 0.875rem; color: var(--accent); letter-spacing: 0.06em; }
   @keyframes menu-in { from { opacity: 0; transform: translateY(14px); } }
 
   @media (max-width: 960px) {
