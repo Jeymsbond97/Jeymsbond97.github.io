@@ -12,7 +12,6 @@ import SectionHead from '../components/home/SectionHead.astro';
 import GlyphRule from '../components/home/GlyphRule.astro';
 import About from '../components/home/About.astro';
 import Education from '../components/home/Education.astro';
-import LangPanels from '../components/home/LangPanels.astro';
 import PostTeaser from '../components/home/PostTeaser.astro';
 import { t, localize, type Lang } from '../i18n/ui';
 import { getProjects, getPosts } from '../lib/content';
@@ -121,11 +120,6 @@ const description = t(lang, 'hero.value');
       <div class="certs">
         {certificates.map((c, i) => <CertCard cert={c} lang={lang} index={i} />)}
       </div>
-      <div class="sub-head" data-reveal>
-        <h3>{t(lang, 'certs.languages')}</h3>
-        <span class="sub-head__line" aria-hidden="true"></span>
-      </div>
-      <LangPanels lang={lang} />
     </div>
   </section>
 
@@ -171,9 +165,6 @@ const description = t(lang, 'hero.value');
   .duo__facts .rl { font-size: 0.875rem; color: var(--muted); }
 
   .certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); }
-  .sub-head { display: flex; align-items: center; gap: var(--s4); margin: var(--s8) 0 var(--s5); }
-  .sub-head h3 { font-family: var(--font-mono); font-weight: 500; font-size: var(--fs-micro); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
-  .sub-head__line { flex: 1; height: 1px; background: linear-gradient(90deg, var(--line-strong), transparent); }
 
   @media (max-width: 960px) {
     /* brief on top, the two clips side by side under it */
