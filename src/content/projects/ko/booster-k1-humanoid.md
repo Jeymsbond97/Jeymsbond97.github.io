@@ -1,11 +1,11 @@
 ---
 title: "Booster K1: 강화학습 기반 휴머노이드 보행"
-outcome: "Booster K1 휴머노이드의 기립·균형·보행 학습 파이프라인을 처음부터 구축하고 있습니다."
-order: 9
+outcome: "Booster K1 휴머노이드의 기립·균형·보행 학습 파이프라인을 직접 설계한 프로젝트입니다."
+order: 11
 group: physical-ai
 featured: true
-period: "2026 – 현재"
-status: "진행 중 · 오픈소스"
+period: "2026"
+status: "오픈소스"
 client: "개인 / 오픈소스"
 role: "단독 개발: K1 모델 도구, PD 기준 제어기, PPO 학습 환경, sim2sim, sim2real"
 cover: "/projects/booster-k1-humanoid/k1-standing.jpg"
@@ -44,4 +44,3 @@ stack:
 - **최소 구현 PPO.** 처음부터 직접 작성하고 CartPole과 Walker2d로 검증한 PPO.
 - **K1 학습 환경.** 기립·푸시 복원용 커스텀 K1 환경.
 - **두 시뮬레이터용 모델.** 직렬·병렬 발목 구조의 MJCF와 Isaac Gym / Isaac Lab용 URDF.
-- **로드맵.** 이후 단계는 GPU 보행 학습, sim2sim 검증, 제로샷 sim2real 배포.

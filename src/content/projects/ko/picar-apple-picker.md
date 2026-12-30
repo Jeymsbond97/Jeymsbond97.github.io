@@ -1,9 +1,9 @@
 ---
 title: "MuJoCo 기반 PiCar 사과 수확 로봇"
 outcome: "카메라로 사과를 찾고 장애물을 피해 주행한 뒤 집어 올리는 시뮬레이션 로봇 카입니다."
-order: 7
+order: 10
 group: physical-ai
-featured: true
+featured: false
 period: "2026"
 status: "오픈소스"
 client: "개인 / 오픈소스"

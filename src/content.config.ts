@@ -8,7 +8,9 @@ const projects = defineCollection({
     subtitle: z.string().optional(),
     outcome: z.string(),
     order: z.number(),
-    group: z.enum(['robotics', 'physical-ai']),
+    group: z.enum(['robotics', 'physical-ai', 'software']),
+    /** Company the work was done for, shown in the page label. Without it: Cutshion for robotics, Independent for the rest. */
+    org: z.string().optional(),
     featured: z.boolean().default(false),
     /* Facts table at the top of the case study. */
     period: z.string(),
@@ -24,7 +26,7 @@ const projects = defineCollection({
     /** CSS object-position for the card crop, e.g. "0% 50%" for a wide side-by-side frame. */
     coverPos: z.string().optional(),
     /** Self-hosted landscape clip (under public/projects/) shown when there is no YouTube video. */
-    clip: z.object({ src: z.string(), poster: z.string(), caption: z.string() }).optional(),
+    clip: z.object({ src: z.string(), poster: z.string(), caption: z.string(), /** 16:9 clip instead of the default side-by-side strip. */ wide: z.boolean().default(false) }).optional(),
     youtube: z.array(z.object({ id: z.string(), title: z.string() })).default([]),
     gallery: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),
     /** Kept for the record only: source access is restricted, so these URLs are never rendered. */

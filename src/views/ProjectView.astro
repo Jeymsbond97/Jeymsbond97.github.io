@@ -17,7 +17,8 @@ const d = entry.data;
 const { Content } = await render(entry);
 const svgKind = d.cover.startsWith('svg:') ? d.cover.slice(4) : null;
 const msn = `MSN-${String(d.order).padStart(2, '0')}`;
-const work = d.group === 'robotics';
+const work = d.group === 'robotics' || Boolean(d.org);
+const groupLabel = { robotics: 'Robotics', 'physical-ai': 'Physical AI', software: 'Software' }[d.group];
 const pad = (n: number) => String(n).padStart(2, '0');
 // Spec grid, 3 columns on desktop: period, status, client, then role next to team (2 + 1) or across the row when there is no team.
 // On 2 columns client takes the whole row when there is no team to sit beside it.
@@ -40,7 +41,7 @@ const sources = [{ label: 'GitHub', primary: true }, ...d.links.map((l) => ({ la
         <a class="back" href={localize(lang, '/projects/')}><Icon name="arrow-left" size={16} /> {t(lang, 'projects.title')}</a>
         <p class="section-label" data-reveal>
           <span class="section-label__idx">{msn}</span><span class="section-label__sep" aria-hidden="true">//</span>
-          {d.group === 'physical-ai' ? 'Physical AI' : 'Robotics'} · {work ? t(lang, 'project.work') : t(lang, 'project.independent')}
+          {groupLabel} · {d.org ? d.org : work ? t(lang, 'project.work') : t(lang, 'project.independent')}
         </p>
         <h1 data-decode>{d.title}</h1>
         <p class="lead" data-reveal style="--i:2">{d.outcome}</p>
@@ -64,8 +65,8 @@ const sources = [{ label: 'GitHub', primary: true }, ...d.links.map((l) => ({ la
         ) : (
           <div class="stage__media" data-reveal="scale">
             {d.clip ? (
-              <figure class="clip">
-                <video controls muted playsinline preload="none" poster={d.clip.poster} width="1280" height="480" aria-label={d.clip.caption}>
+              <figure class:list={['clip', { 'clip--wide': d.clip.wide }]}>
+                <video controls muted playsinline preload="none" poster={d.clip.poster} width="1280" height={d.clip.wide ? 720 : 480} aria-label={d.clip.caption}>
                   <source src={d.clip.src} type="video/mp4" />
                 </video>
                 <figcaption><span class="hud-label">{t(lang, 'project.clip')}</span> {d.clip.caption}</figcaption>
@@ -299,6 +300,7 @@ const sources = [{ label: 'GitHub', primary: true }, ...d.links.map((l) => ({ la
   .art :global(.llm__in) { padding: 4cqi 5cqi 5cqi; gap: 3cqi; }
   .clip { margin: 0; }
   .clip video { width: 100%; height: auto; aspect-ratio: 1280 / 480; background: #000; }
+  .clip--wide video { aspect-ratio: 16 / 9; }
   .clip figcaption { padding: 12px 16px; font-size: 0.875rem; color: var(--muted); border-top: 1px solid var(--line); }
   .clip figcaption .hud-label { color: var(--accent); margin-right: 8px; }
 

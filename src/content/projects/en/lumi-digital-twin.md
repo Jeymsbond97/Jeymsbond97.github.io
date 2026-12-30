@@ -1,9 +1,9 @@
 ---
 title: "JAKA Lumi digital twin in MuJoCo"
 outcome: "A MuJoCo model of Lumi to test LLM and vision control before running on the real robot."
-order: 8
+order: 9
 group: physical-ai
-featured: true
+featured: false
 period: "2026"
 status: "Open source"
 client: "Independent / open source"

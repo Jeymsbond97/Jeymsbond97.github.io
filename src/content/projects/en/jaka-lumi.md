@@ -4,7 +4,7 @@ outcome: "Voice, vision, navigation and pick-and-place for JAKA Lumi, all runnin
 order: 1
 group: robotics
 featured: true
-period: "Oct 2026 – Nov 2026"
+period: "Oct 2026 – present"
 status: "Shown at Robot World 2026 (Nov 2026)"
 client: "Cutshion (in-house R&D)"
 role: "Built it alone from scratch: voice assistant (speech, local LLM, TTS), vision, arm teaching and pick-and-place, navigation, web dashboard and mobile app"
@@ -60,4 +60,5 @@ JAKA Lumi is a mobile manipulator made by JAKA Robotics. It has no assistant beh
 - **Navigation.** Patrol routes on a saved lidar map with stops for people in the path. Greeter, Wave and Welcome modes for exhibitions.
 - **REST API.** A FastAPI service with Swagger docs to control the robot.
 - **Web dashboard.** Live cameras, the lidar map and click-to-drive in the browser.
-- **Mobile app.** A React Native app for Android and iOS phones and tablets to control the robot. It has a joystick, behaviour modes, a STOP button and patrol routes on the map.
+- **Mobile app.** A React Native app for Android and iOS phones and tablets to control the robot. It has a joystick, behaviour modes, a STOP button and patrol routes on the map. New maps, arm poses and joint moves are set up in the app too.
+- **Rose hand-over.** Lumi finds a rose on the table, picks it by the stalk, offers it to the nearest person and lets go on "thank you".

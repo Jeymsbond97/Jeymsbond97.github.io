@@ -1,9 +1,9 @@
 ---
 title: "PiCar apple picker in MuJoCo"
 outcome: "A simulated robot car finds an apple, drives around obstacles and picks it up."
-order: 7
+order: 10
 group: physical-ai
-featured: true
+featured: false
 period: "2026"
 status: "Open source"
 client: "Independent / open source"

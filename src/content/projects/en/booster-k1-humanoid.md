@@ -1,11 +1,11 @@
 ---
 title: "Booster K1: humanoid locomotion with RL"
-outcome: "A from-scratch pipeline that teaches a K1 humanoid to stand, balance and walk."
-order: 9
+outcome: "A from-scratch training pipeline for a K1 humanoid to stand, balance and walk."
+order: 11
 group: physical-ai
 featured: true
-period: "2026 – present"
-status: "Active · open source"
+period: "2026"
+status: "Open source"
 client: "Independent / open source"
 role: "Solo: K1 model tools, PD baseline, PPO training environments, sim2sim and sim2real"
 cover: "/projects/booster-k1-humanoid/k1-standing.jpg"
@@ -44,4 +44,3 @@ stack:
 - **Minimal PPO.** A PPO written from scratch and tested on CartPole and Walker2d.
 - **K1 environment.** A custom K1 environment for standing and push recovery.
 - **Two simulators.** MJCF with serial and parallel ankles plus URDFs for Isaac Gym and Isaac Lab.
-- **Roadmap.** The later stages cover GPU walking training, sim2sim checks and zero-shot sim2real deployment.

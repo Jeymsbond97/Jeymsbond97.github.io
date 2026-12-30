@@ -18,7 +18,8 @@ const poster = vid && existsSync(join(process.cwd(), 'public', 'video', `${vid}.
 const src = poster ?? d.cover;
 const [w, h] = poster ? [720, 1280] : [1280, 800];
 const msn = `MSN-${String(d.order).padStart(2, '0')}`;
-const work = d.group === 'robotics';
+const work = d.group === 'robotics' || Boolean(d.org);
+const groupKey = { robotics: 'projects.group.robotics', 'physical-ai': 'projects.group.physical', software: 'projects.group.software' } as const;
 ---
 <article class:list={['card', 'pcard', `pcard--${size}`]} data-reveal style={`--i:${index}`}>
   <a class="card-link" href={localize(lang, `/projects/${slug}/`)}>
@@ -34,7 +35,7 @@ const work = d.group === 'robotics';
       </div>
     </div>
     <div class="body">
-      <p class="meta"><span class="sr-only">{t(lang, 'project.file')} </span>{msn} <span aria-hidden="true">//</span> {work ? t(lang, 'projects.group.robotics') : t(lang, 'projects.group.physical')}</p>
+      <p class="meta"><span class="sr-only">{t(lang, 'project.file')} </span>{msn} <span aria-hidden="true">//</span> {t(lang, groupKey[d.group])}</p>
       <h3 class="clamp2">{d.title}</h3>
       <p class="outcome clamp2">{d.outcome}</p>
       <ul class="tags">{d.tags.slice(0, 4).map((tg) => <li class="tag">{tg}</li>)}</ul>
