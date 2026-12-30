@@ -33,9 +33,9 @@ export const ui = {
     'about.body1':
       'I am a robotics and Physical AI engineer at Cutshion in Seoul. I take a robot from the crate to a job it does every day. I connect its cameras, arm, gripper and PLC, write the vision and on-device AI, teach the motions on site and build the apps people use to run it.',
     'about.body2':
-      'I work with JAKA collaborative arms, the JAKA Lumi service robot and humanoids in simulation. Before robotics I spent four years on mobile apps, web platforms, IoT and backend services, so I build the whole system around the robot.',
+      'I work with JAKA collaborative arms, the JAKA Lumi service robot and humanoids in simulation. Before robotics I spent four years at KEICO, Exadot and Colibrisoft on mobile apps, web platforms, IoT and backend services, so I build the whole system around the robot.',
     'about.body3':
-      'Outside work I train robot policies with reinforcement learning and imitation learning in NVIDIA Isaac Lab and MuJoCo, including humanoid locomotion on the Booster K1 and sim-to-real transfer.',
+      'I train robot skills with reinforcement learning in NVIDIA Isaac Lab and check them in MuJoCo. In simulation, my policies for Lumi pick up a rose and hand it to a person, and sort balls by colour. A teacher policy sees everything, then a student learns to do the same with only what the robot\'s cameras can give.',
     'about.next.label': 'Robots I program',
     'about.next.body': 'JAKA collaborative arms · JAKA Lumi service robot · Booster K1 humanoid in simulation',
     'about.fact.visa.k': 'Visa',
@@ -48,7 +48,7 @@ export const ui = {
     'section.featured': 'AMR Robotics Projects',
     'section.featured.lead': 'Real robots on real sites. Each one shows what I built myself, kept separate from the work of the company and the robot maker.',
     'section.physical': 'Humanoid and Physical AI Projects',
-    'section.physical.lead': 'My own simulation and robot-learning projects: MuJoCo, reinforcement learning, sim-to-real.',
+    'section.physical.lead': 'Robot skills trained in simulation: reinforcement learning in NVIDIA Isaac Lab, cross-checks in MuJoCo and tools for the real robot.',
     'section.blog': 'Latest from the blog',
     'section.experience': 'Experience',
     'section.skills': 'Skills',
@@ -77,8 +77,6 @@ export const ui = {
     'projects.lead': 'AMR robotics, humanoid robotics and software projects I have built software for at work and on my own.',
     'projects.robotics': 'AMR Robotics Projects',
     'projects.software': 'Software Projects',
-    'projects.soon': 'Coming soon',
-    'projects.soon.body': 'Three software projects will be added here.',
     'projects.physical': 'Humanoid and Physical AI Projects',
 
     'blog.title': 'Blog',
@@ -293,9 +291,9 @@ export const ui = {
     'about.body1':
       '서울 쿳션(Cutshion)의 로봇 및 Physical AI 엔지니어입니다. 로봇을 처음 받은 날부터 현장에서 매일 일하는 날까지 책임집니다. 카메라, 로봇팔, 그리퍼, PLC를 연동하고 비전과 온디바이스 AI를 개발합니다. 현장에서 동작을 티칭하고 운영자가 쓰는 앱까지 만듭니다.',
     'about.body2':
-      'JAKA 협동로봇 암, JAKA Lumi 서비스 로봇, 시뮬레이션 속 휴머노이드를 다룹니다. 로봇 분야로 오기 전에는 4년간 모바일 앱, 웹 플랫폼, IoT, 백엔드 서비스를 개발했기 때문에 로봇을 둘러싼 전체 시스템을 직접 만들 수 있습니다.',
+      'JAKA 협동로봇 암, JAKA Lumi 서비스 로봇, 시뮬레이션 속 휴머노이드를 다룹니다. 로봇 분야로 오기 전에는 KEICO, Exadot, Colibrisoft에서 4년간 모바일 앱, 웹 플랫폼, IoT, 백엔드 서비스를 개발했기 때문에 로봇을 둘러싼 전체 시스템을 직접 만들 수 있습니다.',
     'about.body3':
-      '업무 외에는 NVIDIA Isaac Lab과 MuJoCo에서 강화학습과 모방학습으로 로봇 정책을 학습시킵니다. Booster K1 휴머노이드 보행과 sim-to-real 전환을 다루고 있습니다.',
+      'NVIDIA Isaac Lab에서 강화학습으로 로봇 기술을 학습시키고 MuJoCo에서 검증합니다. 시뮬레이션에서 Lumi가 장미를 집어 사람에게 건네는 정책과 공을 색상별로 분류하는 정책을 만들었습니다. 모든 정보를 아는 교사 정책을 먼저 만들고, 로봇 카메라 정보만 쓰는 학생 정책으로 옮깁니다.',
     'about.next.label': '다루는 로봇',
     'about.next.body': 'JAKA 협동로봇 암 · JAKA Lumi 서비스 로봇 · Booster K1 휴머노이드(시뮬레이션)',
     'about.fact.visa.k': '비자',
@@ -308,7 +306,7 @@ export const ui = {
     'section.featured': 'AMR 로보틱스 프로젝트',
     'section.featured.lead': '실제 현장에서 일하는 실제 로봇입니다. 회사와 로봇 제조사의 몫과 구분해 제가 직접 만든 부분을 소개합니다.',
         'section.physical': '휴머노이드·Physical AI 프로젝트',
-    'section.physical.lead': 'MuJoCo, 강화학습, sim-to-real을 활용한 개인 시뮬레이션 및 로봇 학습 프로젝트입니다.',
+    'section.physical.lead': '시뮬레이션에서 학습한 로봇 기술입니다. NVIDIA Isaac Lab 강화학습, MuJoCo 교차 검증, 실제 로봇용 도구를 다룹니다.',
     'section.blog': '최근 블로그',
     'section.experience': '경력',
     'section.skills': '보유 기술',
@@ -337,8 +335,6 @@ export const ui = {
     'projects.lead': '회사와 개인적으로 소프트웨어를 개발한 AMR 로보틱스, 휴머노이드 로보틱스, 소프트웨어 프로젝트입니다.',
     'projects.robotics': 'AMR 로보틱스 프로젝트',
     'projects.software': '소프트웨어 프로젝트',
-    'projects.soon': '준비 중',
-    'projects.soon.body': '소프트웨어 프로젝트 3건이 곧 추가됩니다.',
     'projects.physical': '휴머노이드·Physical AI 프로젝트',
 
     'blog.title': '블로그',
