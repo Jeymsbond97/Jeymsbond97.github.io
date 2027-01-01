@@ -29,15 +29,14 @@ export const ui = {
     'stats.korean': 'part detection accuracy on a live factory line',
 
     'about.title': 'About',
-    'about.heading': 'Software that puts robots to work on real sites',
-    'about.body1':
-      'I am a robotics and Physical AI engineer at Cutshion in Seoul. I take a robot from the crate to a job it does every day. I connect its cameras, arm, gripper and PLC, write the vision and on-device AI, teach the motions on site and build the apps people use to run it.',
-    'about.body2':
-      'I work with JAKA collaborative arms, the JAKA Lumi service robot and humanoids in simulation. Before robotics I spent four years at KEICO, Exadot and Colibrisoft on mobile apps, web platforms, IoT and backend services, so I build the whole system around the robot.',
-    'about.body3':
-      'I train robot skills with reinforcement learning in NVIDIA Isaac Lab and check them in MuJoCo. In simulation, my policies for Lumi pick up a rose and hand it to a person, and sort balls by colour. A teacher policy sees everything, then a student learns to do the same with only what the robot\'s cameras can give.',
-    'about.next.label': 'Robots I program',
-    'about.next.body': 'JAKA collaborative arms · JAKA Lumi service robot · Booster K1 humanoid in simulation',
+    'about.heading': 'Robotics engineering, from simulation to the factory floor',
+    'about.body1': 'Robotics and Physical AI engineer in Seoul. I develop and deploy service robots, collaborative robots, robot arms and humanoids, working across software, control and hardware.',
+    'about.area.software.t': 'Robot software',
+    'about.area.software.d': 'Perception, motion planning, navigation and human-robot interaction, with AI inference running on the robot.',
+    'about.area.learning.t': 'Robot learning',
+    'about.area.learning.d': 'Control policies trained with reinforcement learning, validated across physics simulators and transferred to real hardware.',
+    'about.area.hardware.t': 'Hardware and commissioning',
+    'about.area.hardware.d': 'On-site factory installation of robots, grippers, cameras, sensors and PLCs, from calibration and motion teaching to customer acceptance.',
     'about.fact.visa.k': 'Visa',
     'about.fact.visa.v': 'E-7 (professional work visa), Seoul',
     'about.fact.langs.k': 'Languages',
@@ -288,15 +287,14 @@ export const ui = {
     'stats.korean': '실제 공장 라인의 부품 판별 정확도',
 
     'about.title': '소개',
-    'about.heading': '로봇이 실제 현장에서 일하게 만드는 소프트웨어',
-    'about.body1':
-      '서울 쿳션(Cutshion)의 로봇 및 Physical AI 엔지니어입니다. 로봇을 처음 받은 날부터 현장에서 매일 일하는 날까지 책임집니다. 카메라, 로봇팔, 그리퍼, PLC를 연동하고 비전과 온디바이스 AI를 개발합니다. 현장에서 동작을 티칭하고 운영자가 쓰는 앱까지 만듭니다.',
-    'about.body2':
-      'JAKA 협동로봇 암, JAKA Lumi 서비스 로봇, 시뮬레이션 속 휴머노이드를 다룹니다. 로봇 분야로 오기 전에는 KEICO, Exadot, Colibrisoft에서 4년간 모바일 앱, 웹 플랫폼, IoT, 백엔드 서비스를 개발했기 때문에 로봇을 둘러싼 전체 시스템을 직접 만들 수 있습니다.',
-    'about.body3':
-      'NVIDIA Isaac Lab에서 강화학습으로 로봇 기술을 학습시키고 MuJoCo에서 검증합니다. 시뮬레이션에서 Lumi가 장미를 집어 사람에게 건네는 정책과 공을 색상별로 분류하는 정책을 만들었습니다. 모든 정보를 아는 교사 정책을 먼저 만들고, 로봇 카메라 정보만 쓰는 학생 정책으로 옮깁니다.',
-    'about.next.label': '다루는 로봇',
-    'about.next.body': 'JAKA 협동로봇 암 · JAKA Lumi 서비스 로봇 · Booster K1 휴머노이드(시뮬레이션)',
+    'about.heading': '시뮬레이션부터 공장 현장까지, 로봇 엔지니어링',
+    'about.body1': '서울에서 활동하는 로봇·Physical AI 엔지니어입니다. 서비스 로봇, 협동로봇, 로봇팔, 휴머노이드를 대상으로 소프트웨어, 제어, 하드웨어 전반을 개발하고 현장에 적용합니다.',
+    'about.area.software.t': '로봇 소프트웨어',
+    'about.area.software.d': '인식, 모션 플래닝, 내비게이션, 인간-로봇 상호작용 개발. AI 추론은 로봇 온보드에서 실행.',
+    'about.area.learning.t': '로봇 학습',
+    'about.area.learning.d': '강화학습 기반 제어 정책 학습, 복수의 물리 시뮬레이터를 통한 검증, 실제 하드웨어 전이.',
+    'about.area.hardware.t': '하드웨어 및 현장 시운전',
+    'about.area.hardware.d': '공장 현장의 로봇, 그리퍼, 카메라, 센서, PLC 설치. 캘리브레이션과 모션 티칭부터 고객사 검수까지 수행.',
     'about.fact.visa.k': '비자',
     'about.fact.visa.v': 'E-7(전문인력 취업비자), 서울 거주',
     'about.fact.langs.k': '언어',
