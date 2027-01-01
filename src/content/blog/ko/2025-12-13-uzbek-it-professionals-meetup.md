@@ -2,7 +2,7 @@
 title: "한국의 우즈베키스탄 IT 전문가들과 함께한 저녁"
 date: 2025-12-13T11:51:00+09:00
 category: Event
-summary: "한국 IT 기업에서 일하는 우즈베키스탄 전문가들과 나눈 경험. 커뮤니티의 힘을 다시 느낀 시간."
+summary: "한국 여러 IT 기업에서 일하는 우즈베키스탄 전문가들과의 네트워킹. 커리어 경험과 업계 인사이트를 공유한 자리."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7405439092907241472/"
 ---
 

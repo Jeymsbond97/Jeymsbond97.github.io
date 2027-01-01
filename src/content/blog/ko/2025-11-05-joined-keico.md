@@ -3,7 +3,7 @@ title: "KEICO(케이코플러스)에 풀스택 개발자로 입사했습니다"
 date: 2025-11-05T09:57:00+09:00
 place: "서울"
 category: Career
-summary: "KEICO Co., Ltd. 풀스택 개발자 입사. Next.js, NestJS, TypeScript 기반 개발."
+summary: "서울의 KEICO Co., Ltd.에 풀스택 개발자로 입사. Next.js, NestJS, TypeScript로 제품 개발 시작."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7391639655714062337/"
 ---
 

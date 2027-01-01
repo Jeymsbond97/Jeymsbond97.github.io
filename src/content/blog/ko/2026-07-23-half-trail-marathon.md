@@ -2,7 +2,7 @@
 title: "하프 트레일 마라톤"
 date: 2026-07-23T21:12:00+09:00
 category: Life
-summary: "가파른 오르막과 바위투성이 산길. 결승선이 모든 고생을 보상해 주었습니다. 다음 목표는 풀코스입니다."
+summary: "가파른 오르막과 바위 지형의 하프 트레일 마라톤 완주. 42km 풀코스 도전을 앞둔 마지막 단계."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7486030462180597760/"
 ---
 

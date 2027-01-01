@@ -2,7 +2,7 @@
 title: "Google 프로젝트 관리 자격증 취득"
 date: 2026-09-11T22:12:00+09:00
 category: Certificate
-summary: "엔지니어링 업무와 병행한 4개월간의 계획 수립, Agile, 리스크 관리, 이해관계자 커뮤니케이션 학습."
+summary: "엔지니어링 업무와 병행한 4개월 과정으로 Google 프로젝트 관리 자격증 취득. 계획 수립, Agile, 리스크 관리, 이해관계자 커뮤니케이션 학습."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7504164912378564608/"
 ---
 

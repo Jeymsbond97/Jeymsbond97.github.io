@@ -2,7 +2,7 @@
 title: "성장 과정에서 맞이한 이정표"
 date: 2025-03-22T20:43:00+09:00
 category: Career
-summary: "정규 교육을 마친 뒤 자기 규율과 온라인 강의, 실전 프로젝트로 키운 역량. 새로운 기회를 향한 준비."
+summary: "대학 졸업 한 달 후의 기록. 자기 주도 학습과 온라인 강의, 실전 프로젝트로 전공 지식을 확장하고 새로운 기회를 준비한 과정."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7309177990871953408/"
 ---
 

@@ -4,7 +4,7 @@ date: 2025-08-24T07:22:00+09:00
 category: Certificate
 cover: "/certificates/udemy-prompt-engineering.jpg"
 coverAlt: "The Complete Prompt Engineering for AI Bootcamp Udemy 수료증"
-summary: "ChatGPT 등 LLM을 위한 프롬프트 설계와 개발 업무 활용법을 다룬 Udemy 부트캠프 수료."
+summary: "Udemy 부트캠프 수료. 고급 프롬프트 설계 전략, ChatGPT 등 LLM을 위한 효과적인 프롬프트 작성, 개발 업무에서의 AI 활용을 학습."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7365146341678702592/"
 ---
 

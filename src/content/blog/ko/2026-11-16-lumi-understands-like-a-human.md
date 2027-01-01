@@ -3,7 +3,7 @@ title: "사람처럼 알아듣는 Lumi"
 date: 2026-11-16T20:24:00+09:00
 place: "서울"
 category: Tech
-summary: "JAKA Lumi는 정해진 명령어 없이 일상적인 말로 한 요청을 수행합니다. 음성 인식, 로컬 LLM, RGB-D 비전이 온보드 컴퓨터에서 함께 동작합니다."
+summary: "JAKA Lumi가 일상적인 말을 로봇 동작으로 바꾸는 방법. 음성 인식, LLM, 음성 합성, 뎁스 카메라 비전이 클라우드 없이 모두 로봇에서 실행됩니다."
 coverAlt: "사무실에서 음성 요청에 응답하는 JAKA Lumi"
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7528055392053010432/"
 ---

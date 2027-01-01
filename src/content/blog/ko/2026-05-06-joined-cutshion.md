@@ -3,7 +3,7 @@ title: "레벨 업: 쿳션에 합류했습니다"
 date: 2026-05-06T21:23:00+09:00
 place: "서울"
 category: Career
-summary: "한국의 로보틱스 소프트웨어 기업 쿳션(Cutshion)에 소프트웨어 엔지니어로 합류. KEICO에서 쌓은 IoT 자동화와 스마트 빌딩 에너지 관리 경험이 바탕."
+summary: "KEICO에서 IoT 자동화와 스마트 빌딩 에너지 관리를 맡은 뒤, 로봇 애플리케이션과 제어 시스템을 개발하는 쿳션에 소프트웨어 엔지니어로 합류."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7457766995028254720/"
 ---
 

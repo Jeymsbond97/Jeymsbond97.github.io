@@ -78,7 +78,7 @@ export function postMedia(slug: string, data: CollectionEntry<'blog'>['data']) {
   const photos = (li.images ?? []).map(sized);
   const images = photos.length ? photos : !li.video && data.cover ? [sized(data.cover)] : [];
   const video = li.video ? { src: li.video, poster: li.poster ? sized(li.poster) : undefined } : undefined;
-  const cover = images[0] ?? video?.poster;
+  const cover = images[0] ?? (data.cover ? sized(data.cover) : video?.poster);
   return { images, video, cover };
 }
 

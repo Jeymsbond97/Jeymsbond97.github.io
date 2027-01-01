@@ -1,8 +1,8 @@
 ---
-title: "바빴던 지난 두 달"
+title: "두 달간의 개발자·로보틱스 행사"
 date: 2026-08-03T09:54:00+09:00
 category: Event
-summary: "컨퍼런스, AI 행사, 로보틱스 전시회와 등산. 저보다 경험 많은 분들에게 배운 두 달."
+summary: "Dev Korea #9를 비롯해 두 달 동안 참가한 컨퍼런스, AI 행사, 로보틱스 전시회. 경험 많은 엔지니어들에게 직접 배운 기록."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7489846195167588352/"
 ---
 

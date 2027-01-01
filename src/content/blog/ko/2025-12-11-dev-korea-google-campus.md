@@ -3,7 +3,7 @@ title: "구글 캠퍼스 서울에서 열린 Dev Korea #5"
 date: 2025-12-11T10:18:00+09:00
 place: "서울"
 category: Event
-summary: "Dev Korea #5에서 얻은 Supabase와 모던 백엔드 개발 인사이트. 서울의 개발자들과 나눈 네트워킹."
+summary: "구글 캠퍼스 서울에서 열린 Dev Korea #5 참가 후기. Supabase와 모던 백엔드 개발, 확장 가능한 제품 설계에 대한 인사이트와 개발자 네트워킹."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7404691009630146560/"
 ---
 

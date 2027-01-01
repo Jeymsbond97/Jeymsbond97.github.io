@@ -1,8 +1,8 @@
 ---
-title: "풀코스 마라톤 완주 (42km + 4km)"
+title: "42km 풀코스 마라톤 완주"
 date: 2026-08-05T20:51:00+09:00
 category: Life
-summary: "언젠가 풀코스 마라톤을 완주하겠다는 스스로와의 약속을 지켰습니다. 길을 잃어 4km를 더 달렸습니다."
+summary: "첫 공식 대회 한 달 만에 첫 풀코스 마라톤을 완주하며 오랜 개인 목표를 달성."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7490736360639651840/"
 ---
 

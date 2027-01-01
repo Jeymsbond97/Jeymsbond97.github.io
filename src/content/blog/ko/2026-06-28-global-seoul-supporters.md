@@ -3,7 +3,7 @@ title: "2026 글로벌 서울 서포터즈에 선정되었습니다"
 date: 2026-06-28T18:05:00+09:00
 place: "서울"
 category: Event
-summary: "26개국 외국인 주민들과 함께 더 포용적인 서울을 위해 우즈베키스탄 대표로 활동합니다."
+summary: "서울특별시와 IWIK가 함께하는 프로그램에 우즈베키스탄 대표로 선정. 26개국 외국인 주민이 더 포용적인 서울을 위한 의견을 나눕니다."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7476923777650675712/"
 ---
 

@@ -2,7 +2,7 @@
 title: "첫 공식 트레일 마라톤: 213명 중 26위"
 date: 2026-07-07T11:59:00+09:00
 category: Life
-summary: "평지 5km도 버거웠던 제가 비 내리는 산길에서 213명 중 26위로 완주했습니다."
+summary: "몇 달간의 훈련 끝에 첫 공식 트레일 대회에서 213명 중 26위로 완주. 가파른 오르막과 바윗길, 수백 개의 계단이 이어진 비 오는 산악 코스."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7480093183092355072/"
 ---
 

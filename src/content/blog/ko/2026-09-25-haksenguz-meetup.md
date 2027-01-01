@@ -3,7 +3,7 @@ title: "HaksengUz 밋업: 휴머노이드 로보틱스와 Physical AI"
 date: 2026-09-25T22:25:00+09:00
 place: "서울"
 category: Event
-summary: "Eldor Fozilov님의 휴머노이드 로보틱스·Physical AI 강연과 삼성전자까지의 커리어 이야기."
+summary: "Eldor Fozilov님의 휴머노이드 로보틱스·Physical AI 강연 정리. 로봇 학습 방법, 선도 기업이 요구하는 역량, 삼성전자까지의 커리어 과정."
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7509241692168962048/"
 ---
 
