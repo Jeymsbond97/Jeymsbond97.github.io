@@ -25,6 +25,34 @@ export const stats = [
   { value: 99.7, suffix: '%', key: 'stats.korean' },
 ] as const;
 
+/** About section: three short tables under the work areas. */
+export const aboutFacts: { title: L; rows: { k: L; v: L }[] }[] = [
+  {
+    title: { en: 'Work status', ko: '체류·거주' },
+    rows: [
+      { k: { en: 'Visa', ko: '비자' }, v: { en: 'E-7', ko: 'E-7' } },
+      { k: { en: 'Type', ko: '유형' }, v: { en: 'Professional', ko: '전문인력' } },
+      { k: { en: 'Based in', ko: '거주지' }, v: { en: 'Seoul', ko: '서울' } },
+    ],
+  },
+  {
+    title: { en: 'Languages', ko: '언어' },
+    rows: [
+      { k: { en: 'Korean', ko: '한국어' }, v: { en: 'TOPIK 4', ko: 'TOPIK 4급' } },
+      { k: { en: 'English', ko: '영어' }, v: { en: 'Fluent', ko: '유창' } },
+      { k: { en: 'Uzbek', ko: '우즈베크어' }, v: { en: 'Native', ko: '모국어' } },
+    ],
+  },
+  {
+    title: { en: 'Work mode', ko: '근무 형태' },
+    rows: [
+      { k: { en: 'On-site', ko: '현장 근무' }, v: { en: 'Available', ko: '가능' } },
+      { k: { en: 'Remote', ko: '원격 근무' }, v: { en: 'Available', ko: '가능' } },
+      { k: { en: 'Business travel', ko: '출장' }, v: { en: 'Available', ko: '가능' } },
+    ],
+  },
+];
+
 export interface Job {
   title: L;
   company: L;

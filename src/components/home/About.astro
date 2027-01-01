@@ -1,15 +1,10 @@
 ---
 import SectionHead from './SectionHead.astro';
 import { t, type Lang, type UIKey } from '../../i18n/ui';
+import { aboutFacts } from '../../data/profile';
 interface Props { lang: Lang; idx: number }
 const { lang, idx } = Astro.props;
 
-// Three separate facts, never merged into one line.
-const facts: { k: UIKey; v: UIKey }[] = [
-  { k: 'about.fact.visa.k', v: 'about.fact.visa.v' },
-  { k: 'about.fact.langs.k', v: 'about.fact.langs.v' },
-  { k: 'about.fact.work.k', v: 'about.fact.work.v' },
-];
 const areas: { t: UIKey; d: UIKey }[] = [
   { t: 'about.area.software.t', d: 'about.area.software.d' },
   { t: 'about.area.learning.t', d: 'about.area.learning.d' },
@@ -34,14 +29,16 @@ const pad = (n: number) => String(n).padStart(2, '0');
       ))}
     </ul>
 
-    <dl class="facts" data-stagger>
-      {facts.map((f) => (
-        <div class="fact" data-reveal>
-          <dt>{t(lang, f.k)}</dt>
-          <dd>{t(lang, f.v)}</dd>
-        </div>
+    <div class="facts hud-panel hud-panel--static" data-reveal>
+      {aboutFacts.map((f) => (
+        <section class="fact">
+          <h3>{f.title[lang]}</h3>
+          <dl>
+            {f.rows.map((r) => <div><dt>{r.k[lang]}</dt><dd>{r.v[lang]}</dd></div>)}
+          </dl>
+        </section>
       ))}
-    </dl>
+    </div>
   </div>
 </section>
 
@@ -57,17 +54,25 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .area h3 { font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem); line-height: 1.3; margin-bottom: var(--s2); }
   .area p { margin: 0; font-size: 0.9375rem; line-height: 1.6; color: var(--muted); }
 
-  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); margin: var(--s5) 0 0; }
-  .fact { padding: var(--s4) var(--s5) 0; border-top: 1px solid var(--line); }
-  .fact dt { margin-bottom: 6px; font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
-  .fact dd { margin: 0; color: var(--text); font-weight: 500; }
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: var(--s4); padding: var(--s5) 0; }
+  .fact { position: relative; z-index: 2; padding: 0 var(--s5); }
+  .fact + .fact { border-left: 1px solid var(--line); }
+  .fact h3 { margin-bottom: var(--s3); font-family: var(--font-mono); font-weight: 500; font-size: var(--fs-micro); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .fact dl { margin: 0; }
+  .fact dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s4); padding: 10px 0; }
+  .fact dl > div + div { border-top: 1px dashed var(--line); }
+  .fact dl > div:last-child { padding-bottom: 0; }
+  .fact dt { font-size: 0.9375rem; color: var(--muted); }
+  .fact dd { margin: 0; font-size: 0.9375rem; font-weight: 500; color: var(--text); text-align: right; }
 
   @media (max-width: 960px) {
     .about { grid-template-columns: 1fr; gap: var(--s5); margin-bottom: var(--s6); }
   }
   @media (max-width: 780px) {
-    .areas, .facts { grid-template-columns: 1fr; gap: var(--s3); }
-    .fact { padding: var(--s3) 0 0; }
+    .areas, .facts { grid-template-columns: 1fr; }
+    .areas { gap: var(--s3); }
+    .facts { margin-top: var(--s3); }
+    .fact + .fact { margin-top: var(--s5); padding-top: var(--s5); border-left: 0; border-top: 1px solid var(--line); }
   }
   @media (max-width: 640px) { .section { --section: 44px; } }
 </style>
