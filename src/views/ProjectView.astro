@@ -69,7 +69,7 @@ const sources = [{ label: 'GitHub', primary: true }, ...d.links.map((l) => ({ la
                 <video controls muted playsinline preload="none" poster={d.clip.poster} width="1280" height={d.clip.wide ? 720 : 480} aria-label={d.clip.caption}>
                   <source src={d.clip.src} type="video/mp4" />
                 </video>
-                <figcaption><span class="hud-label">{t(lang, 'project.clip')}</span> {d.clip.caption}</figcaption>
+                <figcaption><span class="hud-label">{t(lang, d.clip.real ? 'project.clipReal' : 'project.clip')}</span> {d.clip.caption}</figcaption>
               </figure>
             ) : svgKind ? (
               <div class="art"><CoverArt seed={slug} kind={svgKind} label={d.coverAlt} lang={lang} /></div>

@@ -1,14 +1,14 @@
 ---
-title: "Lumi rose hand-over with reinforcement learning"
+title: "Lumi rose handover: training in Isaac Lab"
 outcome: "A policy trained in NVIDIA Isaac Lab picks a rose off a table and offers it to a person."
-order: 7
+order: 8
 group: physical-ai
 org: "Cutshion"
 featured: true
 period: "Dec 2026"
 status: "Training complete"
 client: "Cutshion (in-house R&D)"
-role: "Built it alone: simulation scene, rewards, PPO training, teacher-student distillation, MuJoCo cross-check, and the camera-guided hand-over on the real robot"
+role: "Built it alone: simulation scene, rewards, PPO training, teacher-student distillation and MuJoCo cross-check"
 cover: "/projects/lumi-rose-handover/offer.webp"
 coverPos: "60% 40%"
 coverAlt: "Simulated Lumi holding a rose upright in front of a person in Isaac Lab"
@@ -45,12 +45,12 @@ stack:
 ## What I built
 
 - **Training scene.** Lumi, the table and the rose in NVIDIA Isaac Lab, with 512 robots training at once.
-- **Reward design.** Each step towards the hand-over pays: hold, lift, bloom up, at the person, still for 1 s. Drops, table pressure and jerky moves cost.
+- **Reward design.** Each step towards the handover pays: hold, lift, bloom up, at the person, still for 1 s. Drops, table pressure and jerky moves cost.
 - **Teacher.** Learned with PPO from the simulator's exact rose state over about 8,000 iterations.
 - **Student.** Distilled from the teacher, then trained further with PPO. It gets only what Lumi's cameras and joints can give, and a small memory keeps the rose's place while the hand hides it.
 - **Domain randomization.** Rose mass and friction, table height, gripper timing, command delay, camera noise and lost detections change in every episode.
 - **Second simulator.** The same policy runs in MuJoCo to check that it does not rely on one physics engine.
-- **On the real Lumi.** The hand-over also runs on the robot with planned, camera-guided motion. Lumi finds the rose, picks it by the stalk, offers it to the nearest person and lets go on "thank you".
+- **On the real Lumi.** The hardware run has its own page: [Lumi rose handover on the real robot](/projects/lumi-rose-real-robot/).
 
 ## Results
 

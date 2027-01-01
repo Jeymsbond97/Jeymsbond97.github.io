@@ -1,7 +1,7 @@
 ---
 title: "강화학습 기반 Lumi 색상 분류"
 outcome: "학습된 정책이 트레이의 공을 집어 같은 색 상자에 넣습니다."
-order: 8
+order: 9
 group: physical-ai
 org: "쿳션"
 featured: true

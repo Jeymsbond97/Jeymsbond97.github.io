@@ -1,7 +1,7 @@
 ---
 title: "FECO 에너지 관리 앱"
 outcome: "건물의 에너지 사용량을 확인하고 IoT 기기를 원격 제어하는 Flutter 앱입니다."
-order: 12
+order: 13
 group: software
 org: "KEICO"
 featured: false

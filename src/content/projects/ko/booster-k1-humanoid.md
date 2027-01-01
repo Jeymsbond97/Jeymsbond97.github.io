@@ -1,7 +1,7 @@
 ---
 title: "Booster K1: 강화학습 기반 휴머노이드 보행"
 outcome: "Booster K1 휴머노이드의 기립·균형·보행 학습 파이프라인을 직접 설계한 프로젝트입니다."
-order: 11
+order: 12
 group: physical-ai
 featured: true
 period: "2026"

@@ -61,4 +61,4 @@ JAKA Lumi is a mobile manipulator made by JAKA Robotics. It has no assistant beh
 - **REST API.** A FastAPI service with Swagger docs to control the robot.
 - **Web dashboard.** Live cameras, the lidar map and click-to-drive in the browser.
 - **Mobile app.** A React Native app for Android and iOS phones and tablets to control the robot. It has a joystick, behaviour modes, a STOP button and patrol routes on the map. New maps, arm poses and joint moves are set up in the app too.
-- **Rose hand-over.** Lumi finds a rose on the table, picks it by the stalk, offers it to the nearest person and lets go on "thank you".
+- **Rose handover.** Lumi finds a rose on the table, picks it by the stalk, offers it to the nearest person and lets go on "thank you".

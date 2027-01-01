@@ -1,14 +1,14 @@
 ---
-title: "강화학습 기반 Lumi 장미 전달"
+title: "Lumi 장미 전달: Isaac Lab 학습"
 outcome: "NVIDIA Isaac Lab에서 학습한 정책이 테이블 위의 장미를 집어 사람에게 건넵니다."
-order: 7
+order: 8
 group: physical-ai
 org: "쿳션"
 featured: true
 period: "2026년 12월"
 status: "학습 완료"
 client: "쿳션 (사내 R&D)"
-role: "단독 개발: 시뮬레이션 환경, 보상 설계, PPO 학습, 교사-학생 증류, MuJoCo 교차 검증, 실제 로봇의 카메라 기반 장미 전달"
+role: "단독 개발: 시뮬레이션 환경, 보상 설계, PPO 학습, 교사-학생 증류, MuJoCo 교차 검증"
 cover: "/projects/lumi-rose-handover/offer.webp"
 coverPos: "60% 40%"
 coverAlt: "Isaac Lab에서 사람 앞에 장미를 세워 들고 있는 시뮬레이션 Lumi"
@@ -50,7 +50,7 @@ stack:
 - **학생 정책.** 교사 정책에서 증류한 뒤 PPO로 추가 학습. Lumi의 카메라와 관절에서 얻을 수 있는 정보만 사용하며, 손이 장미를 가려도 메모리로 위치를 기억.
 - **도메인 랜덤화.** 장미 무게와 마찰, 테이블 높이, 그리퍼 시간, 명령 지연, 카메라 노이즈, 검출 누락을 에피소드마다 변경.
 - **두 번째 시뮬레이터.** 같은 정책을 MuJoCo에서 실행해 특정 물리 엔진에만 의존하지 않는지 확인.
-- **실제 Lumi.** 실제 로봇에서는 카메라 기반 계획 동작으로 장미를 전달합니다. 장미를 찾아 줄기를 잡고 가장 가까운 사람에게 내밀며, "감사합니다"를 들으면 놓습니다.
+- **실제 Lumi.** 실제 로봇 실행은 별도 페이지에서 볼 수 있습니다: [실제 로봇에서의 Lumi 장미 전달](/ko/projects/lumi-rose-real-robot/).
 
 ## 결과
 

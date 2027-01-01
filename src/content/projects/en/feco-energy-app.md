@@ -1,7 +1,7 @@
 ---
 title: "FECO energy management app"
 outcome: "A Flutter app to watch a building's energy use and control its IoT devices remotely."
-order: 12
+order: 13
 group: software
 org: "KEICO"
 featured: false

@@ -1,7 +1,7 @@
 ---
 title: "Lumi colour sorting with reinforcement learning"
 outcome: "A learned policy picks balls from a tray and drops each one into the box of its colour."
-order: 8
+order: 9
 group: physical-ai
 org: "Cutshion"
 featured: true

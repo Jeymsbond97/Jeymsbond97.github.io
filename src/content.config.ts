@@ -26,7 +26,7 @@ const projects = defineCollection({
     /** CSS object-position for the card crop, e.g. "0% 50%" for a wide side-by-side frame. */
     coverPos: z.string().optional(),
     /** Self-hosted landscape clip (under public/projects/) shown when there is no YouTube video. */
-    clip: z.object({ src: z.string(), poster: z.string(), caption: z.string(), /** 16:9 clip instead of the default side-by-side strip. */ wide: z.boolean().default(false) }).optional(),
+    clip: z.object({ src: z.string(), poster: z.string(), caption: z.string(), /** 16:9 clip instead of the default side-by-side strip. */ wide: z.boolean().default(false), /** Footage of the real robot, not a simulation. */ real: z.boolean().default(false) }).optional(),
     youtube: z.array(z.object({ id: z.string(), title: z.string() })).default([]),
     gallery: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),
     /** Kept for the record only: source access is restricted, so these URLs are never rendered. */

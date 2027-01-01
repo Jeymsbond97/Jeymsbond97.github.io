@@ -68,7 +68,7 @@ const description = t(lang, 'hero.value');
   <section class="section physical" id="physical-ai" aria-labelledby="physical-h">
     <div class="container">
       <SectionHead idx={3} label="Physical AI" title={t(lang, 'section.physical')} lead={t(lang, 'section.physical.lead')} id="physical-h" />
-      <div class="grid-3">
+      <div class="grid-3 grid-3--pairs">
         {physical.map((p, i) => <ProjectCard project={p.entry} slug={p.slug} lang={lang} index={i} />)}
       </div>
     </div>
@@ -148,6 +148,7 @@ const description = t(lang, 'hero.value');
   .bento > :global(.pcard--lg) > :global(.card-link) { flex: 1 1 auto; }
   .bento > :global(.pcard--lg) :global(.body) { flex: 0 0 auto; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
+  .grid-3--pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .physical { background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--accent-2) 5%, transparent) 30%, transparent); }
 
   /* Field footage: a short brief, then the two tall 9:16 Robot World clips side by side */
