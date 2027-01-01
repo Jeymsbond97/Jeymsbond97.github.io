@@ -47,7 +47,7 @@ export const ui = {
 
     'section.featured': 'AMR Robotics Projects',
     'section.featured.lead': 'Industrial and service robots deployed with my software.',
-    'section.physical': 'Humanoid and Physical AI Projects',
+    'section.physical': 'Physical AI Projects',
     'section.physical.lead': 'Robot skills trained in simulation and transferred to real hardware.',
     'section.blog': 'Latest from the blog',
     'section.experience': 'Experience',
@@ -306,7 +306,7 @@ export const ui = {
 
     'section.featured': 'AMR 로보틱스 프로젝트',
     'section.featured.lead': '제가 개발한 소프트웨어로 동작하는 산업용·서비스 로봇.',
-        'section.physical': '휴머노이드·Physical AI 프로젝트',
+        'section.physical': 'Physical AI 프로젝트',
     'section.physical.lead': '시뮬레이션에서 학습해 실제 로봇으로 옮긴 로봇 기술.',
     'section.blog': '최근 블로그',
     'section.experience': '경력',

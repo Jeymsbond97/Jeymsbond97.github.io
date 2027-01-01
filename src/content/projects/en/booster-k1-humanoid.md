@@ -3,7 +3,7 @@ title: "Booster K1: humanoid locomotion with RL"
 outcome: "A from-scratch training pipeline for a K1 humanoid to stand, balance and walk."
 order: 12
 group: physical-ai
-featured: true
+featured: false
 period: "2026"
 status: "Open source"
 client: "Independent / open source"

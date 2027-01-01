@@ -4,7 +4,7 @@ outcome: "A learned policy picks balls from a tray and drops each one into the b
 order: 9
 group: physical-ai
 org: "Cutshion"
-featured: true
+featured: false
 period: "Nov 2026 – Dec 2026"
 status: "Training complete"
 client: "Cutshion (in-house R&D)"

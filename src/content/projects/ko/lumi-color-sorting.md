@@ -4,7 +4,7 @@ outcome: "학습된 정책이 트레이의 공을 집어 같은 색 상자에 �
 order: 9
 group: physical-ai
 org: "쿳션"
-featured: true
+featured: false
 period: "2026년 11월 – 2026년 12월"
 status: "학습 완료"
 client: "쿳션 (사내 R&D)"
