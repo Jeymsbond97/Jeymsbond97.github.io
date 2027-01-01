@@ -20,7 +20,7 @@ export const profile = {
 
 export const stats = [
   { value: 4, suffix: '+', key: 'stats.software' },
-  { value: 14, suffix: '', key: 'stats.robots' },
+  { value: 15, suffix: '', key: 'stats.robots' },
   { value: 2, suffix: '', key: 'stats.acceptance' },
   { value: 99.7, suffix: '%', key: 'stats.korean' },
 ] as const;
@@ -53,9 +53,9 @@ export const experience: Job[] = [
       en: [
         'JAKA Lumi service robot: built the whole application software alone on NVIDIA Jetson AGX Thor. Voice requests in Korean and English run on the robot with whisper.cpp speech recognition, a local LLM (Ollama) and TTS. YOLO with TensorRT on RGB-D cameras finds people and objects in 3D. My own hand-eye calibration (3.3 mm) drives pick-and-place with the 6-axis arm.',
         'Lumi control apps: a web dashboard with live cameras, map and click-to-drive, plus a React Native app for Android and iOS phones and tablets to control the robot. Both run on a FastAPI REST API.',
-        'Robot learning: trained a rose hand-over policy for Lumi with PPO in NVIDIA Isaac Lab on 512 parallel robots. In simulation the teacher reaches 94.1% and the camera-only student 88.3%. A colour-sorting policy built the same way reaches 97.4% and 92.1%.',
+        'Robot learning: trained a rose handover policy for Lumi with PPO in NVIDIA Isaac Lab on 512 parallel robots. In simulation the teacher reaches 94.1% and the camera-only student 88.3%. A colour-sorting policy built the same way reaches 97.4% and 92.1%.',
         'Sim-to-real tools: teacher-student distillation, domain randomization, a MuJoCo digital twin for cross-checks, ONNX export and a safety layer that checks arm moves before they start.',
-        'Rose hand-over on Lumi: camera-guided planned picking of a 4 mm stalk on the real robot, an offer to the nearest person and release on "thank you".',
+        'Rose handover on the real Lumi: finds the rose by camera, grasps a 4 mm stalk, offers it to the nearest person and lets go on "thank you". 41 of 50 trials succeeded (82%), about 6 points below simulation.',
         'Navigation: mapping, lidar localization and patrol routes with ROS 2 on Lumi.',
         'Taesung factory automation: replaced unreliable part sensors on a packing line with 3 cameras and a trained full/empty classifier (99.7% accuracy). A FastAPI line server drives 2 JAKA cobots and an LS PLC over Modbus TCP. Delivered and passed customer acceptance.',
         'Prinpia factory automation: a book palletizing cell where one generic JAKA program stacks books of many sizes, resumes at the exact layer after any stop and switches stackers automatically. Python operator app and Modbus I/O. Delivered and passed customer acceptance.',
@@ -69,7 +69,7 @@ export const experience: Job[] = [
         'Lumi 제어 앱: 실시간 카메라, 지도, 클릭 주행을 지원하는 웹 대시보드와 로봇 제어용 Android·iOS 휴대폰·태블릿 React Native 앱. 두 앱 모두 FastAPI REST API 기반.',
         '로봇 학습: NVIDIA Isaac Lab에서 로봇 512대를 병렬로 실행해 PPO로 Lumi 장미 전달 정책 학습. 시뮬레이션 성공률은 교사 정책 94.1%, 카메라 전용 학생 정책 88.3%. 같은 방식의 색상 분류 정책은 97.4%, 92.1%.',
         'Sim-to-real 도구: 교사-학생 증류, 도메인 랜덤화, 교차 검증용 MuJoCo 디지털 트윈, ONNX 변환, 팔 동작을 시작 전에 검사하는 안전 계층.',
-        'Lumi 장미 전달: 실제 로봇에서 카메라 기반 계획 동작으로 4mm 줄기를 집고 가장 가까운 사람에게 내밀며, 감사 인사를 들으면 놓는 기능.',
+        '실제 Lumi의 장미 전달: 카메라로 장미를 찾아 4mm 줄기를 집고 가장 가까운 사람에게 내밀며, 감사 인사를 들으면 놓는 기능. 50회 중 41회 성공(82%), 시뮬레이션과의 격차 약 6%p.',
         '내비게이션: ROS 2 기반 Lumi 지도 작성, 라이다 위치 추정, 순찰 경로.',
         'Taesung 공장 자동화: 포장 라인의 불안정한 부품 감지 센서를 카메라 3대와 직접 학습시킨 적재 판별 분류기(정확도 99.7%)로 대체. FastAPI 라인 서버로 JAKA 협동로봇 2대와 LS PLC(Modbus TCP) 제어. 납품 및 고객사 검수 통과.',
         'Prinpia 공장 자동화: 다양한 크기의 도서를 범용 JAKA 프로그램 하나로 적재하고 정지 후 정확한 층에서 재개하며 스태커를 자동 전환하는 팔레타이징 셀. Python 운영 앱, Modbus I/O 연동. 납품 및 고객사 검수 통과.',
@@ -208,58 +208,58 @@ export interface Achievement {
 
 export const achievements: Achievement[] = [
   {
-    kind: 'degree',
-    year: '2025',
-    title: { en: "Bachelor's diploma", ko: '학사 학위' },
-    detail: {
-      en: 'B.E. Computer Science and Engineering, Jeonbuk National University. Graduated in Feb 2025 with a GPA of 3.7.',
-      ko: '전북대학교 컴퓨터공학 학사. 2025년 2월 학점 3.7로 졸업.',
-    },
-  },
-  {
     kind: 'award',
     year: '2023',
     title: { en: 'Excellent Student Award', ko: '우수학생상' },
-    detail: { en: 'Top 10 of the department at Jeonbuk National University.', ko: '전북대학교 학과 성적 상위 10명.' },
+    detail: {
+      en: 'Awarded by Jeonbuk National University for academic excellence. Ranked in the top 10 of the Computer Science department.',
+      ko: '전북대학교가 학업 성과를 인정해 수여. 컴퓨터공학과 성적 상위 10위.',
+    },
   },
   {
     kind: 'community',
     year: '2024',
-    title: { en: 'WAYU city coordinator', ko: 'WAYU 시티 코디네이터' },
+    title: { en: 'WAYU city coordinator', ko: 'WAYU 전주 코디네이터' },
     detail: {
-      en: 'City coordinator of the Wayu.uz Korea branch in Jeonju. Recruited volunteers and ran community events.',
-      ko: 'Wayu.uz 한국 지사 전주 시티 코디네이터. 자원봉사자 모집, 지역 행사·봉사 프로젝트 운영.',
+      en: 'Coordinated the Jeonju activities of the World Association of Youth of Uzbekistan, Korea branch. Recruited volunteers and organised community events.',
+      ko: '우즈베키스탄 세계청년협회(WAYU) 한국 지부의 전주 지역 담당. 자원봉사자 모집과 커뮤니티 행사 기획·운영.',
     },
   },
   {
     kind: 'code',
     year: '2020',
-    title: { en: 'National Youth Web Hackathon', ko: '전국 청소년 웹 해커톤' },
-    detail: { en: 'Built and presented a web app as a team in Uzbekistan.', ko: '우즈베키스탄 대회에서 팀으로 웹 앱 개발 및 발표.' },
+    title: { en: 'National Youth Web Hackathon', ko: '전국 청년 웹 해커톤' },
+    detail: {
+      en: 'National web development competition in Uzbekistan. Built a working web app with my team and presented it at the event.',
+      ko: '우즈베키스탄 전국 웹 개발 대회. 팀으로 웹 앱을 완성하고 현장에서 발표.',
+    },
   },
   {
     kind: 'globe',
     year: '2026',
     title: { en: 'Global Seoul Supporter', ko: '글로벌 서울 서포터즈' },
-    detail: { en: 'Selected to represent Uzbekistan. Run by the Seoul Metropolitan Government and IWIK with members from 26 countries.', ko: '우즈베키스탄 대표로 선발. 서울특별시와 IWIK가 운영하며 26개국 참가.' },
-  },
-  {
-    kind: 'expo',
-    year: '2026',
-    title: { en: 'Robot World 2026', ko: '로보월드 2026' },
-    detail: { en: 'Represented Cutshion at KINTEX and showed visitors JAKA Lumi running the software I built.', ko: 'KINTEX에서 쿳션을 대표해 직접 개발한 소프트웨어로 동작하는 JAKA Lumi 시연.' },
+    detail: {
+      en: 'Selected to represent Uzbekistan among residents from 26 countries. Advises on making Seoul more inclusive, with the Seoul Metropolitan Government and IWIK.',
+      ko: '26개국 외국인 주민 가운데 우즈베키스탄 대표로 선정. 서울특별시·IWIK와 함께 더 포용적인 서울을 위한 의견 제안.',
+    },
   },
   {
     kind: 'run',
     year: '2026',
-    title: { en: 'Full marathon, 42 km', ko: '풀코스 마라톤 42km' },
-    detail: { en: 'Finished the full distance, plus 4 km after a wrong turn.', ko: '길을 잘못 들어 4km를 더 달리고도 풀코스 완주.' },
+    title: { en: 'Full marathon finisher', ko: '풀코스 마라톤 완주' },
+    detail: {
+      en: 'Completed the full 42 km distance at the 2026 Hangang marathon in Seoul, one month after my first official race.',
+      ko: '2026 서울 한강 마라톤 42km 풀코스 완주. 첫 공식 대회 이후 한 달 만의 기록.',
+    },
   },
   {
     kind: 'run',
     year: '2026',
     title: { en: 'Trail marathons', ko: '트레일 마라톤' },
-    detail: { en: 'First official trail race: 26th of 213 runners on a rainy mountain course. A half trail marathon followed.', ko: '첫 공식 트레일 대회에서 213명 중 26위. 이어서 하프 트레일 마라톤 완주.' },
+    detail: {
+      en: 'Placed 26th of 213 runners in my first official trail race, an 11 km mountain course. Completed a 21 km half trail marathon the same month.',
+      ko: '첫 공식 트레일 대회(11km 산악 코스)에서 213명 중 26위. 같은 달 21km 하프 트레일 마라톤 완주.',
+    },
   },
 ];
 
@@ -285,7 +285,7 @@ export const skills: SkillGroup[] = [
     code: 'PHYS.AI',
     items: ['Reinforcement learning (PPO)', 'Teacher-student distillation', 'Imitation learning (DAgger)', 'Reward design', 'Domain randomization', 'NVIDIA Isaac Lab', 'MuJoCo', 'Sim-to-sim', 'Sim-to-real', 'Digital twin', 'ONNX', 'PyTorch', 'Humanoid locomotion', 'VLA models'],
     proof: {
-      en: 'In Isaac Lab, the Lumi rose hand-over (94.1% teacher, 88.3% camera-only student) and colour sorting (97.4% and 92.1%). In MuJoCo, a digital twin of Lumi and a PiCar apple picker with 87 of 90 clean pick-ups.',
+      en: 'In Isaac Lab, the Lumi rose handover (94.1% teacher, 88.3% camera-only student) and colour sorting (97.4% and 92.1%). In MuJoCo, a digital twin of Lumi and a PiCar apple picker with 87 of 90 clean pick-ups.',
       ko: 'Isaac Lab의 Lumi 장미 전달(교사 94.1%, 카메라 전용 학생 88.3%)과 색상 분류(97.4%, 92.1%). MuJoCo의 Lumi 디지털 트윈과 90회 중 87회 성공한 PiCar 사과 집기.',
     },
   },

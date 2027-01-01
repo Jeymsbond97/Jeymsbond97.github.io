@@ -19,7 +19,7 @@ const emblems: Record<AchievementKind, string> = {
 };
 const pad = (n: number) => String(n).padStart(2, '0');
 // Phones show this many badges until the visitor asks for the rest.
-const FIRST = 4;
+const FIRST = 6;
 ---
 <section class="section edu-sec" id="education" aria-labelledby="edu-h">
   <div class="container">
@@ -121,7 +121,7 @@ const FIRST = 4;
   .wall-head__count .dot-type { font-size: 1rem; color: var(--text); }
 
   /* Badge wall */
-  .wall { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); }
+  .wall { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
   .badge { display: flex; flex-direction: column; padding: var(--s5); min-height: 100%; }
   .badge > * { position: relative; z-index: 2; }
   .badge__top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--s4); }
@@ -145,7 +145,6 @@ const FIRST = 4;
 
   .wall-more { display: flex; width: 100%; margin-top: var(--s4); }
 
-  @media (max-width: 1100px) { .wall { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 860px) {
     .degrees { grid-template-columns: 1fr; }
     .deg { padding: var(--s5); min-height: 0; }
