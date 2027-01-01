@@ -14,7 +14,7 @@ import About from '../components/home/About.astro';
 import Education from '../components/home/Education.astro';
 import PostTeaser from '../components/home/PostTeaser.astro';
 import { t, localize, type Lang } from '../i18n/ui';
-import { getProjects, getPosts } from '../lib/content';
+import { getProjects, getPosts, postMedia } from '../lib/content';
 import { certificates, videos, techMarquee, profile } from '../data/profile';
 import linkedin from '../data/linkedin.json';
 
@@ -28,11 +28,11 @@ const reel = projects.find((p) => p.slug === videos[0].project);
 if (!reel) throw new Error(`Home videos link to a missing project: ${videos[0].project}`);
 const reelHref = localize(lang, `/projects/${reel.slug}/`);
 
-// Blog teaser: only posts with a real photo (LinkedIn images, or the video poster), newest first.
-type Synced = { images?: string[]; poster?: string; reactions?: number };
+// Blog teaser: only posts with a real photo (LinkedIn images, the post's own cover, or the video poster), newest first.
+type Synced = { reactions?: number };
 const synced = linkedin as Record<string, Synced>;
 const posts = (await getPosts(lang))
-  .map((p) => ({ ...p, cover: synced[p.slug]?.images?.[0] ?? synced[p.slug]?.poster, reactions: synced[p.slug]?.reactions }))
+  .map((p) => ({ ...p, cover: postMedia(p.slug, p.entry.data).cover?.src, reactions: synced[p.slug]?.reactions }))
   .filter((p): p is typeof p & { cover: string } => Boolean(p.cover))
   .slice(0, 3);
 

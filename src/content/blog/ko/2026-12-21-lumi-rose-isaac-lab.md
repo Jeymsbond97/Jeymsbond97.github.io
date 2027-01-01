@@ -2,7 +2,7 @@
 title: "Lumi에게 장미 건네는 법 가르치기: Isaac Lab 학습"
 date: 2026-12-21T19:53:00+09:00
 category: Tech
-cover: "/projects/lumi-rose-handover/offer.webp"
+cover: "/blog/2026-12-21-lumi-rose-isaac-lab/cover.jpg"
 summary: "강화학습으로 장미 파지 정책 학습. NVIDIA Isaac Lab에서 로봇 512대 병렬 학습, 교사-학생 증류, 카메라 정보만으로 성공률 88.3% 달성."
 coverAlt: "NVIDIA Isaac Lab에서 장미를 집는 시뮬레이션 Lumi"
 linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7540731125221216275/"

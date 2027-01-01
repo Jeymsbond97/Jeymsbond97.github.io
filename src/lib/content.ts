@@ -77,8 +77,12 @@ export function postMedia(slug: string, data: CollectionEntry<'blog'>['data']) {
   const li = linkedinOf(slug);
   const photos = (li.images ?? []).map(sized);
   const images = photos.length ? photos : !li.video && data.cover ? [sized(data.cover)] : [];
-  const video = li.video ? { src: li.video, poster: li.poster ? sized(li.poster) : undefined } : undefined;
-  const cover = images[0] ?? (data.cover ? sized(data.cover) : video?.poster);
+  const own = data.cover ? sized(data.cover) : undefined;
+  const still = li.poster ? sized(li.poster) : undefined;
+  // The post's own cover also replaces the first video frame, but only when the shape matches the video.
+  const fits = own && still && Math.abs(own.width / own.height - still.width / still.height) < 0.05;
+  const video = li.video ? { src: li.video, poster: fits ? own : still } : undefined;
+  const cover = images[0] ?? own ?? still;
   return { images, video, cover };
 }
 
